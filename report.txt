@@ -1,0 +1,7 @@
+== Failed attempts per IP ==
+      4 127.0.0.1
+== Usernames tried ==
+      3 testuser
+      1 hacker
+== Suspicious IPs (3 or more failures) ==
+ALERT: 127.0.0.1 failed 4 times
